@@ -10,6 +10,9 @@
 ## Combat tank
 ![](images/units/combat_tank/01.jpg)
 
+## Rocket launcher
+![](images/units/rocket_launcher/01.jpg)
+
 ## Crawler
 
 # Aircrafts

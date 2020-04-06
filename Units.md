@@ -12,12 +12,16 @@
 | Air speed       | N/A     |
 | Agility         | 30      |
 | Max terrain lvl | 10      |
+| Turret tracking | 20      |
 | Energy shield   | N/A     |
 | Armor           | 1000    |
+| Scout range     | 150     |
 | Min. fire range | 10      |
 | Max. fire range | 100     |
+| Attack ground   | Yes     |
+| Attack air      | No      |
 | Base cost       | 1500    |
-| Sell refund.    | N/A     |
+| Sell refund     | N/A     |
 
 ![](images/units/main_tank/01.jpg)
 

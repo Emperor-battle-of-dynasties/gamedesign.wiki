@@ -5,6 +5,18 @@
 
 # Vehicles
 ## Main tank
+
+| Attribute       | Value.  |
+| --------------- | ------- |
+| Ground speed    | 50      |
+| Air speed       | N/A     |
+| Agility         | 30      |
+| Max terrain lvl | 10      |
+| Energy shield   | N/A     |
+| Armor           | 1000    |
+| Base cost       | 1500    |
+| Sell refund.    | N/A     |
+
 ![](images/units/main_tank/01.jpg)
 
 ## Combat tank

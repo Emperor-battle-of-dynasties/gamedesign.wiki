@@ -20,6 +20,8 @@
 | Max. fire range | 100     |
 | Attack ground   | Yes     |
 | Attack air      | No      |
+| Primary damage  | 250     |
+| Secondary damage| 70      |
 | Base cost       | 1500    |
 | Sell refund     | N/A     |
 

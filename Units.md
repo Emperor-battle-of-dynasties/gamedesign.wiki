@@ -7,13 +7,15 @@
 ## Main tank
 
 | Attribute       | Value.  |
-| --------------- | ------- |
+| :-------------- | ------- |
 | Ground speed    | 50      |
 | Air speed       | N/A     |
 | Agility         | 30      |
 | Max terrain lvl | 10      |
 | Energy shield   | N/A     |
 | Armor           | 1000    |
+| Min. fire range | 10      |
+| Max. fire range | 100     |
 | Base cost       | 1500    |
 | Sell refund.    | N/A     |
 

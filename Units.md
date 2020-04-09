@@ -4,6 +4,13 @@
 ## Grenadier
 
 # Vehicles
+
+## Trike
+![](images/units/trike/01.jpg)
+
+## Sting
+![](images/units/sting/01.jpg)
+
 ## Main tank
 
 | Attribute       | Value.  |
